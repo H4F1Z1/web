@@ -2846,7 +2846,7 @@ November 30, 2026
   let isExamRunning = false;
   let timerInterval = null;
 
-  const CORRECT_TOKEN = "920354";   // <--- GANTI TOKEN INI
+  const CORRECT_TOKEN = "123456";   // <--- GANTI TOKEN INI
   const DURASI_UJIAN_MENIT = 60;    // <--- GANTI DURASI UJIAN (dalam menit, misal: 60 atau 90)
   let sisaDetik = DURASI_UJIAN_MENIT * 60;
 
@@ -2866,7 +2866,7 @@ November 30, 2026
   const aiInput = document.getElementById('fiz-ai-input');
   const aiMessages = document.getElementById('fiz-ai-messages');
   const aiSend = document.getElementById('fiz-ai-send');
-  const AI_API_URL = 'https://YOUR-PTERODACTYL-API-DOMAIN/api/chat';
+  const AI_API_URL = 'http://127.0.0.1:3000/api/chat';
   const aiHistory = [];
 
   function toggleAiChat(force) {
