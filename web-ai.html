@@ -2808,7 +2808,7 @@ November 30, 2026
       <button id="exit-btn" onclick="keluarUjian()" disabled title="Tombol akan aktif setelah waktu habis">🔒 Keluar Ujian</button>
     </div>
   </div>
-  <iframe id="exam-frame" src="https://forms.gle/HfNzdD7SHQucr7MV6" marginheight="0" marginwidth="0">Memuat&#8230;</iframe>
+  <iframe id="exam-frame" src="about:blank" marginheight="0" marginwidth="0">Memuat&#8230;</iframe>
   <section id="fiz-ai-chat" aria-label="Fiz AI Chat" aria-hidden="true">
     <div id="fiz-ai-chat-header"><span>Fiz AI Assistant</span><button id="fiz-ai-chat-close" type="button" aria-label="Tutup chat">&times;</button></div>
     <div id="fiz-ai-messages" aria-live="polite"><div class="fiz-ai-message bot">Halo! Gue Fiz AI. Mau tanya apa?</div></div>
@@ -2842,7 +2842,14 @@ November 30, 2026
   <button onclick="location.reload()">Kembali ke Halaman Awal</button>
 </div>
 
+<script src="config.js"></script>
 <script>
+const formLink = window.CBT_CONFIG?.formLink;
+
+if (formLink) {
+  document.getElementById('exam-frame').src = formLink;
+}
+
   let isExamRunning = false;
   let timerInterval = null;
 
